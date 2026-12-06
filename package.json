@@ -15,7 +15,7 @@
     "namespace": "rediscoveringThePast"
   },
   "dependencies": {
-    "@museumwnf/sharinghistory-rediscovering-the-past-data": "^1.0.14",
+    "@museumwnf/sharinghistory-rediscovering-the-past-data": "^1.0.15",
     "@museumwnf/viewer-core": "^2.29.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.90.0",
